@@ -3,7 +3,7 @@
     "author": "Nikita Prokopov",
     "variables":
     {
-        "accent": "#58bae7",
+        "accent": "#2BC0FF",
         "highlight": "#FFBC5D",
         "red": "#ef786c",
         "black": "#1a1a1a"
@@ -16,7 +16,7 @@
         "accent":                      "var(accent)",
         "line_highlight":              "#f0f0f0",
         "misspelling":                 "#7bbf72",
-        "selection":                   "#cee7f3",
+        "selection":                   "#C3E9F9",
         "selection_border_width":      "0",
         "inactive_selection":          "#dcdcdc",
         "selection_corner_radius":     "0",

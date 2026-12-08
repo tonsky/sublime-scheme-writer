@@ -11,7 +11,7 @@
     "globals":
     {
         "foreground":                  "var(foreground)",
-        "background":                  "#1b1b1b",
+        "background":                  "#0E1415",
         "caret":                       "var(accent)",
         "accent":                      "var(accent)",
         "line_highlight":              "#222",
